@@ -1,0 +1,6 @@
+streamlit   #Build the web interface.
+pypdf   #Extract text and page information from research papers.
+sentence-transformers    #Convert text into numerical embeddings
+chromadb    #Store embeddings and retrieve relevant passages.
+groq     #Connect to a hosted LLM for answer generation.
+python-dotenv    #Securely manage API credentials.

@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+vector_db/
+.DS_Store
+Thumbs.db
+.vscode/
+data/raw/*.pdf
+data/processed/
